@@ -52,6 +52,7 @@ Para usarla en **claude.ai**: comprime la carpeta de la skill en `.zip` y súbel
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | Copywriting, SEO, conversión, analítica y estrategia de contenido. | EN |
 | [fatihaydost/brand-identity-skill](https://github.com/fatihaydost/brand-identity-skill) | Identidad de marca completa desde un brief: logo, tipografía, paleta y manual. | EN |
 | [nateherkai/roast-room](https://github.com/nateherkai/roast-room) | Un consejo de asesores virtuales (Bezos, Hormozi, Buffett…) debate tu decisión de negocio. | EN |
+| [Editorial Calendar de Lead Scorer](https://github.com/nymphar-ai/lead-scorer-plugin/blob/main/plugins/lead-scorer-outreach/skills/editorial-calendar/SKILL.md) | Organiza el calendario editorial y programa las publicaciones aprobadas de LinkedIn mediante el MCP de Lead Scorer. | EN |
 
 ### Programación
 
